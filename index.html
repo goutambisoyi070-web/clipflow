@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ClipFlow turns long YouTube videos into viral short clips with AI." />
+    <title>ClipFlow - Turn YouTube Videos into Viral Clips</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d4f63d'/%3E%3Cpath d='M20 43V21h8v22zm10 0V16h8v27zm10 0V26h8v17z' fill='%23191916'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="nav">
+      <a class="brand" href="#" aria-label="ClipFlow home">
+        <span class="brand-mark">
+          <span></span><span></span><span></span>
+        </span>
+        ClipFlow
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="nav-button" href="#get-started">Get started <span>↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="pulse"></span> AI-powered clip creation</div>
+        <h1>Turn videos into <span>viral clips.</span></h1>
+        <p class="hero-copy">Paste a YouTube link and let AI find your best moments, add captions, and prepare scroll-stopping shorts in minutes.</p>
+
+        <form class="url-form" id="clip-form">
+          <div class="url-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.59 13.41a1.98 1.98 0 0 0 2.82 0l3.18-3.18a4 4 0 0 0-5.66-5.66l-1.82 1.82M13.41 10.59a1.98 1.98 0 0 0-2.82 0l-3.18 3.18a4 4 0 0 0 5.66 5.66l1.82-1.82" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input id="youtube-url" type="url" placeholder="Paste a YouTube video link" aria-label="YouTube video link" required />
+          </div>
+          <button type="submit">Generate clips <span>→</span></button>
+        </form>
+        <p class="form-note" id="form-note">No credit card required · 3 free clips</p>
+
+        <div class="clip-stage" aria-label="Example generated clips">
+          <div class="glow glow-left"></div>
+          <div class="glow glow-right"></div>
+          <article class="phone-card phone-left">
+            <div class="video-preview preview-one">
+              <div class="caption"><b>"The secret to</b><br/>building anything"</div>
+              <button class="play" aria-label="Play clip"><span></span></button>
+            </div>
+            <div class="clip-meta"><span><i></i> 0:42</span><strong>94%</strong></div>
+          </article>
+          <article class="phone-card phone-main">
+            <div class="video-preview preview-main">
+              <div class="platform-tag">YouTube Shorts</div>
+              <div class="caption"><b>Don't give up</b><br/><em>before it gets easy.</em></div>
+              <div class="progress"><span></span></div>
+              <button class="play" aria-label="Play clip"><span></span></button>
+            </div>
+            <div class="clip-meta"><span><i></i> 0:38</span><strong>98%</strong></div>
+          </article>
+          <article class="phone-card phone-right">
+            <div class="video-preview preview-two">
+              <div class="caption"><b>My biggest</b><br/>unfair advantage"</div>
+              <button class="play" aria-label="Play clip"><span></span></button>
+            </div>
+            <div class="clip-meta"><span><i></i> 0:51</span><strong>91%</strong></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="trust">
+        <p>Built for creators, marketers, and growing brands</p>
+        <div class="logo-row" aria-label="Supported platforms">
+          <span>YOUTUBE</span>
+          <span class="logo-tiktok">TikTok</span>
+          <span class="logo-insta">Instagram</span>
+          <span>LinkedIn</span>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="section-heading">
+          <p>Everything you need</p>
+          <h2>From long video to <span>shared clip.</span></h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <div class="feature-icon">✦</div>
+            <h3>AI finds the moments</h3>
+            <p>Our AI detects the most engaging moments and ranks them by viral potential.</p>
+          </article>
+          <article>
+            <div class="feature-icon">CC</div>
+            <h3>Captions that pop</h3>
+            <p>Generate animated, accurate captions in one click and style them to match your brand.</p>
+          </article>
+          <article>
+            <div class="feature-icon">↗</div>
+            <h3>Ready to publish</h3>
+            <p>Export perfectly sized clips for TikTok, Reels, Shorts, and LinkedIn.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
